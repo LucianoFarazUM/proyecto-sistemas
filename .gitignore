@@ -1,0 +1,110 @@
+
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Packages
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+parts/
+sdist/
+var/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env/
+env.bak/
+venv.bak/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# Translations
+*.mo
+*.pot
+
+# PyInstaller
+*.manifest
+*.spec
+
+# mypy
+.mypy_cache/
+
+# Pyre
+.pyre/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Python compiled
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets / env files
+.env
+.env.*
+secrets.yml
+
+# Misc
+*.swp
+*~
+
+# Proyecto específico: ignorar caches y artefactos generados
+traffic_sistem/__pycache__/
+*/__pycache__/
+
+# Optional: carpeta de cobertura o reportes locales
+reports/
+
+# node modules (por si acaso hay front-end en el proyecto)
+node_modules/
+
+# Ignore build artifacts from packaging tools
+dist/
+build/
+
+# End of .gitignore
