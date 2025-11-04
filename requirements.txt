@@ -1,0 +1,4 @@
+
+# Dependencias mínimas (proyecto usa librería estándar)
+# Si querés visualizaciones opcionales, podés descomentar matplotlib
+# matplotlib
